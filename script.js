@@ -30,8 +30,7 @@
         { id: 2, name: "Leo Peter", initial: "LP" },
         { id: 3, name: "Horacio Arenas", initial: "HA" },
         { id: 4, name: "Diego Cardenas", initial: "DC" },
-        { id: 5, name: "Chris", initial: "CH" },
-        { id: 6, name: "Tere", initial: "TR" },
+        { id: 5, name: "Sopa", initial: "SP" },
         { id: 7, name: "Angie", initial: "AZ" }
     ];
 
